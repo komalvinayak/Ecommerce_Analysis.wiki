@@ -67,11 +67,8 @@ analysispart3/
 
 ## 📸 Preview
 
-You can add screenshots here:
 
-```
-![Dashboard Preview](https://github.com/komalvinayak/Ecommerce_Analysis/Dashboard_Ecommerce.mp4)``
-```
+```[Dashboard_Ecommerce_Video](https://github.com/komalvinayak/Ecommerce_Analysis/blob/main/Ecommerce_Dashboard.mp4)``
 
 ---
 
